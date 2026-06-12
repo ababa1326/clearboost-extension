@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">ClearBoost dark variant</title>
+  <rect width="128" height="128" rx="30" fill="#064e3b"/>
+  <rect x="3" y="3" width="122" height="122" rx="27" fill="none" stroke="#34d399" stroke-width="6"/>
+  <path fill="#fff" d="M25 52a7 7 0 0 1 7-7h15l19-16c5-4 12-1 12 6v58c0 7-7 10-12 6L47 83H32a7 7 0 0 1-7-7V52Z"/>
+  <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="9" d="M89 78V43m0 0L76 56m13-13 13 13"/>
+</svg>

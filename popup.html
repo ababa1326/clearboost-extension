@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ClearBoost</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <img class="mark" src="icons/icon.svg" alt="">
+        <div class="identity">
+          <strong>ClearBoost</strong>
+          <span id="site-label">This tab</span>
+        </div>
+        <button id="pro-button" class="pro-pill" type="button" title="ClearBoost Pro — $2.99 once. No subscription. EQ presets + per-site volume memory.">
+          Pro — free during launch
+        </button>
+      </header>
+
+      <section class="level" aria-labelledby="level-value">
+        <div id="dial" class="dial">
+          <div class="dial-inner">
+            <strong id="level-value">100%</strong>
+            <span>tab volume</span>
+          </div>
+        </div>
+        <div class="slider-row">
+          <button id="decrease" class="step" type="button" aria-label="Decrease volume by 10%">-</button>
+          <div class="slider-wrap">
+            <input id="gain" type="range" min="0" max="600" step="1" value="100" aria-label="Volume boost">
+            <span class="native-tick" aria-hidden="true"></span>
+          </div>
+          <button id="increase" class="step" type="button" aria-label="Increase volume by 10%">+</button>
+        </div>
+      </section>
+
+      <section class="actions" aria-label="Audio controls">
+        <button id="mute" class="control" type="button">
+          <span class="control-icon" aria-hidden="true">M</span>
+          <span>Mute</span>
+        </button>
+        <button id="compressor" class="control wide" type="button">
+          <span class="control-icon" aria-hidden="true">C</span>
+          <span>Prevent distortion</span>
+        </button>
+        <button id="reset" class="control" type="button">
+          <span class="control-icon" aria-hidden="true">R</span>
+          <span>Reset</span>
+        </button>
+      </section>
+
+      <section class="presets" aria-labelledby="preset-title">
+        <div class="section-label">
+          <span id="preset-title">EQ presets</span>
+          <span class="pro-label">PRO</span>
+        </div>
+        <div class="preset-row">
+          <button class="preset selected" type="button" data-preset="flat">Flat<span class="lock"> lock</span></button>
+          <button class="preset" type="button" data-preset="bass">Bass Boost<span class="lock"> lock</span></button>
+          <button class="preset" type="button" data-preset="voice">Voice<span class="lock"> lock</span></button>
+          <button class="preset" type="button" data-preset="treble">Treble<span class="lock"> lock</span></button>
+        </div>
+      </section>
+
+      <section class="memory">
+        <div>
+          <strong>Remember level for this site</strong>
+          <span>Applies when this site starts playing audio</span>
+        </div>
+        <label class="switch">
+          <input id="remember" type="checkbox">
+          <span class="switch-track"></span>
+        </label>
+      </section>
+
+      <p id="status" class="status" role="status" aria-live="polite">
+        Ready when this tab plays audio.
+      </p>
+
+      <footer>
+        <button id="shortcuts-link" class="footer-link" type="button">Customize free shortcuts</button>
+        <span>No ads &middot; no tracking &middot; no funny business &middot;
+          <a href="https://github.com/ababa1326/clearboost-extension" target="_blank" rel="noreferrer">open source</a>
+        </span>
+      </footer>
+    </main>
+
+    <div id="permission-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="permission-title">
+      <div class="modal-card">
+        <span class="modal-mark">Optional permission</span>
+        <h2 id="permission-title">Remember this site?</h2>
+        <p>ClearBoost needs access to tab addresses only to read this site's hostname and restore its saved volume when audio starts.</p>
+        <p>Addresses never leave your browser. No browsing history is collected.</p>
+        <div class="modal-actions">
+          <button id="permission-cancel" class="secondary" type="button">Not now</button>
+          <button id="permission-continue" class="primary" type="button">Continue</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
