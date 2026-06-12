@@ -2,7 +2,7 @@
 
 ## Summary
 
-up to 600% — no ads, no tracking. Safe tab volume boost with distortion control, EQ, shortcuts, and per-site memory.
+Boost tab volume up to 600% — no ads, no tracking. Distortion control, EQ presets, shortcuts, and per-site memory.
 
 ## Full description
 
@@ -32,7 +32,7 @@ FEATURES
 - Automatic capture shutdown at normal 100% playback
 - Light and dark themes
 
-ClearBoost Pro is free during launch. ClearBoost Pro — $2.99 once. No subscription. EQ presets + per-site volume memory. Keyboard shortcuts remain free.
+ClearBoost Pro — $2.99 once, no subscription — includes the EQ presets and per-site volume memory. During launch, Pro features are free. Keyboard shortcuts are always free.
 
 ## Permission justifications
 
